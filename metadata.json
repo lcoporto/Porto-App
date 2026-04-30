@@ -1,0 +1,8 @@
+{
+  "name": "Porto App - Autopeças Inteligentes",
+  "description": "Sistema Inteligente de Captura e Aquisição de Peças Automotivas com identificação por IA e busca em marketplaces.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
